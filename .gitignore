@@ -1,0 +1,48 @@
+# Sistema operacional e logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Editor/IDE
+.vscode/
+**/.idea/
+**/*.iml
+
+# Dart/Flutter
+**/.dart_tool/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub/
+**/.pub-cache/
+**/build/
+
+# Android/Gradle
+**/.gradle/
+**/android/local.properties
+
+# iOS/macOS
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/ephemeral/
+**/macos/Flutter/ephemeral/
+
+# Linux/Windows Flutter desktop
+**/linux/flutter/ephemeral/
+**/windows/flutter/ephemeral/
+
+# C/C++ artefatos
+**/*.o
+**/*.obj
+**/*.out
+**/*.exe
+**/*.dll
+**/*.so
+**/*.dylib
+**/*.a
+**/*.lib
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake-build-*/
+
+*/**/node_modules/
