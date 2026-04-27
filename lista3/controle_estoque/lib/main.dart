@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 
 import 'src/product.dart';
 import 'src/inventory_repository.dart';
+import 'src/inventory_repository_api.dart';
 
 void main() {
   runApp(const MyApp());
@@ -35,7 +36,7 @@ class InventoryPage extends StatefulWidget {
 }
 
 class _InventoryPageState extends State<InventoryPage> {
-  final InventoryRepository _repository = InventoryRepository();
+  final InventoryRepository _repository = InventoryRepositoryApi();
   final TextEditingController _nameController = TextEditingController();
   final TextEditingController _quantityController = TextEditingController();
 

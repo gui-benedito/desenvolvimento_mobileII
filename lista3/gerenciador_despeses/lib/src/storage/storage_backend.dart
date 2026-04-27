@@ -1,6 +1,4 @@
 import 'storage_contract.dart';
-import 'storage_backend_stub.dart'
-    if (dart.library.io) 'storage_backend_io.dart'
-    if (dart.library.html) 'storage_backend_web.dart';
+import 'storage_backend_api.dart';
 
-JsonStorageBackend createJsonStorageBackend() => createBackend();
+JsonStorageBackend createJsonStorageBackend() => ApiStorageBackend();
